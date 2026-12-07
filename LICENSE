@@ -1,0 +1,58 @@
+VirtuCamDesk Software License Agreement (Personal Use Only / Non-Commercial)
+Version 1.0 — Copyright (c) 2026 insomn14. All Rights Reserved.
+
+IMPORTANT — READ CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING THIS SOFTWARE.
+
+This License Agreement ("Agreement") governs your use of the compiled binary
+release of VirtuCamDesk, including its installers, packages, libraries, icons,
+and accompanying documentation ("Software"), made available by insomn14 ("Licensor").
+
+1. PROPRIETARY OWNERSHIP & CONFIDENTIALITY OF SOURCE CODE
+   The Software is proprietary. Source code for the Software is NOT licensed,
+   disclosed, or distributed under this Agreement. All title, intellectual
+   property rights, and copyrights in and to the Software remain exclusively
+   with the Licensor.
+
+2. GRANT OF LICENSE (PERSONAL, NON-COMMERCIAL USE ONLY)
+   Subject to your strict compliance with this Agreement, Licensor grants you a
+   limited, non-exclusive, non-transferable, non-sublicensable, revocable
+   license to download, install, and run the Software solely for your own
+   personal, non-commercial use on devices you own or control.
+
+3. RESTRICTIONS
+   You may NOT:
+   (a) Use the Software for any commercial, business, corporate, governmental,
+       monetized, or revenue-generating purpose (including paid streaming,
+       commercial broadcasting, client services, SaaS hosting, or enterprise
+       deployment) without obtaining a separate written commercial license from
+       the Licensor;
+   (b) Redistribute, sell, rent, lease, lend, publish, mirror, or sublicense
+       the Software or any release package to third parties;
+   (c) Reverse engineer, decompile, disassemble, or attempt to derive the
+       source code, algorithms, or underlying structure of the Software, except
+       and only to the extent expressly permitted by applicable mandatory law
+       or third-party LGPL library relinking obligations;
+   (d) Remove, obscure, or alter any copyright, trademark, or proprietary
+       notices included with the Software.
+
+4. THIRD-PARTY COMPONENTS
+   The Software dynamically links against third-party open-source libraries
+   (such as Qt 6, PipeWire, and FFmpeg) which remain governed by their
+   respective licenses as listed in THIRD_PARTY_NOTICES.md.
+
+5. TERMINATION
+   This Agreement is effective until terminated. Your rights under this
+   Agreement terminate automatically without notice if you fail to comply with
+   any term hereof. Upon termination, you must cease all use and destroy all
+   copies of the Software.
+
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+   OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+   INABILITY TO USE THE SOFTWARE.
+
+For commercial licensing inquiries, contact the Licensor via:
+https://github.com/insomn14/VirtuCamDesk
